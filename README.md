@@ -19,8 +19,10 @@ social-post-app/
 
 ## Links
 
-- **Live Demo:** _TBD_
-- **Backend API:** _TBD_
+- **Live Demo (frontend):** https://social-post-app-xi.vercel.app
+- **Backend API:** https://social-post-backend-btuy.onrender.com (health check: `/api/health`)
+
+> The backend runs on Render's free plan, so the first request after inactivity can take 30-60 seconds.
 
 ## API Documentation
 
